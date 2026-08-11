@@ -1336,6 +1336,7 @@ compose.desktop {
             }
             linux {
                 iconFile.set(project.file("src/desktopMain/resources/icons/nuvio-app-icon-transparent.png"))
+                debMaintainer = "hello@nuvio.tv"
             }
         }
 
